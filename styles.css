@@ -34,4 +34,63 @@ p {
     color: #666;
     font-size: 1.2rem;
     line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.corgi {
+    font-size: 3rem;
+    margin: 2rem 0;
+    animation: wiggle 2s ease-in-out infinite;
+    cursor: pointer;
+}
+
+@keyframes wiggle {
+    0%, 100% { transform: rotate(-3deg); }
+    50% { transform: rotate(3deg); }
+}
+
+.ball-button {
+    background: linear-gradient(135deg, #ff6b6b, #ffa726);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+    margin-top: 1rem;
+}
+
+.ball-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 107, 107, 0.4);
+}
+
+.ball-button:active {
+    transform: translateY(0);
+}
+
+.ball {
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    background: radial-gradient(circle at 30% 30%, #ff8c00, #ff4500);
+    border-radius: 50%;
+    display: none;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(255, 69, 0, 0.4);
+    border: 2px solid #ff6b47;
+}
+
+.ball::before {
+    content: '';
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    width: 15px;
+    height: 15px;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 50%;
 }
